@@ -59,7 +59,7 @@ body {
 /* ========================= */
 /* SPAN LABEL                */
 /* ========================= */
-span {
+mark {
     background-color: hsl(47, 88%, 63%);
     padding: 6px 10px;
     border-radius: 5px;
@@ -89,18 +89,18 @@ h1 {
 /* ========================= */
 /* AUTHOR SECTION            */
 /* ========================= */
-.author {
+address {
     display: flex;
     align-items: center;  
     gap: 10px;
     margin-top: 10px;
 }
 
-.author img {
+address img {
     width: 40px;
 }
 
-.author p {
+address p {
     margin: 0;
     font-weight: 800;
 }
